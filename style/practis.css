@@ -1,0 +1,56 @@
+h1{
+    color: yellow;
+    background-color: rgb(234, 24, 24);
+    border: 15px double silver;
+    padding:10px ;
+    text-align: center;
+    box-shadow: inset;
+    
+}
+
+article{
+    background-color: black;
+    color: yellow;
+    padding: 15px;
+    border: 15px solid silver;
+    text-align: center;
+}
+
+div{
+    background-color: silver;
+    border: 15px double springgreen;
+    padding: 15px;
+
+}
+
+h2{
+    text-align: center;
+color: rgb(210, 2, 20);
+    font-size: 35px;
+    text-shadow: 0 0 10px rgb(11, 9, 9);
+}
+header{
+   background-color: cornflowerblue;
+   background-size: auto;
+   border: 10px solid cornflowerblue;
+    
+    
+}
+
+
+section{
+    font-size: 25px;
+    background-color: blueviolet;
+    border: 15px solid red;
+    padding: 15px;
+    
+}
+
+footer{
+    font-size: 25px;
+    border: 15px dotted rgb(8, 93, 211);
+     padding: 15px;
+     background-color: rgb(197, 206, 197);
+     text-align: center;
+
+}
